@@ -1,0 +1,3 @@
+[submodule "packages/gurux-dlms"]
+	path = packages/gurux-dlms
+	url = https://github.com/gvtret/Gurux.DLMS.Python.git

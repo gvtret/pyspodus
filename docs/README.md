@@ -9,6 +9,7 @@
 | [`01_architecture.md`](design/01_architecture.md) | **Главный документ.** Архитектура системы, сервисы и их компоненты, DLMS-протокол, базы данных, безопасность, тестирование, диаграммы. |
 | [`02_database.sql`](design/02_database.sql) | DDL всех схем PostgreSQL: registry, scheduler, measurements, audit, auth, exports, idempotency. |
 | [`03_messaging.md`](design/03_messaging.md) | Детальные схемы очередей RabbitMQ и payload-форматы для каждого типа сообщений. |
+| [`04_implementation_plan.md`](design/04_implementation_plan.md) | Детальный план реализации по шагам (17 шагов, 43 человеко/дня). |
 
 ### `thirdparty/` — нормативные стандарты
 
